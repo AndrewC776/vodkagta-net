@@ -1,0 +1,10 @@
+record/
+__pycache__/
+.DS_Store
+.env*
+*.zip
+*.exe
+*.dll
+*.rom
+*.iso
+node_modules/
